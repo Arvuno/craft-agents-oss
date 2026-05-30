@@ -624,6 +624,9 @@ This project uses the [Claude Agent SDK](https://www.npmjs.com/package/@anthropi
 
 We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
+## Contributing
+PRs welcome!
+
 ## Security
 
 ### Local MCP Server Isolation
